@@ -1,0 +1,151 @@
+Order_ID,Order_Date,Customer_ID,Product_ID,Product_Name,Category,Quantity,Unit_Price_INR,Discount_Percent,City,Region,Payment_Mode,Gross_Sales_INR,Discount_Amount_INR,Net_Sales_INR
+ORD5001,2026-03-21,CUST004,P002,Bluetooth Speaker,Electronics,4,1499,15,Delhi,North,Cash,5996,899.4,5096.6
+ORD5002,2026-06-25,CUST031,P003,USB Cable,Accessories,3,199,10,Pune,West,Cash,597,59.7,537.3
+ORD5003,2026-03-23,CUST008,P007,Backpack,Bags,5,1299,5,Mumbai,West,Net Banking,6495,324.75,6170.25
+ORD5004,2026-05-29,CUST020,P010,Notebook Set,Stationery,3,299,5,Indore,Central,Credit Card,897,44.85,852.15
+ORD5005,2026-01-13,CUST012,P002,Bluetooth Speaker,Electronics,5,1499,15,Hyderabad,South,Cash,7495,1124.25,6370.75
+ORD5006,2026-03-06,CUST020,P002,Bluetooth Speaker,Electronics,4,1499,20,Delhi,North,Net Banking,5996,1199.2,4796.8
+ORD5007,2026-02-05,CUST022,P009,Desk Lamp,Home & Lifestyle,4,899,5,Delhi,North,UPI,3596,179.8,3416.2
+ORD5008,2026-05-04,CUST016,P007,Backpack,Bags,4,1299,10,Mumbai,West,Net Banking,5196,519.6,4676.4
+ORD5009,2026-03-09,CUST035,P005,Smart Watch,Electronics,5,2499,5,Nashik,West,UPI,12495,624.75,11870.25
+ORD5010,2026-03-28,CUST025,P006,Water Bottle,Home & Lifestyle,4,399,0,Mumbai,West,Cash,1596,0.0,1596.0
+ORD5011,2026-05-31,CUST005,P012,Mobile Holder,Accessories,1,299,10,Bengaluru,South,Credit Card,299,29.9,269.1
+ORD5012,2026-05-26,CUST039,P010,Notebook Set,Stationery,3,299,5,Jaipur,North,Credit Card,897,44.85,852.15
+ORD5013,2026-01-27,CUST035,P003,USB Cable,Accessories,4,199,0,Indore,Central,UPI,796,0.0,796.0
+ORD5014,2026-05-01,CUST012,P010,Notebook Set,Stationery,4,299,10,Delhi,North,Cash,1196,119.6,1076.4
+ORD5015,2026-04-13,CUST011,P007,Backpack,Bags,3,1299,0,Bengaluru,South,UPI,3897,0.0,3897.0
+ORD5016,2026-03-27,CUST004,P006,Water Bottle,Home & Lifestyle,4,399,10,Indore,Central,Cash,1596,159.6,1436.4
+ORD5017,2026-04-11,CUST035,P007,Backpack,Bags,3,1299,10,Indore,Central,Credit Card,3897,389.7,3507.3
+ORD5018,2026-03-21,CUST012,P008,Headphones,Electronics,2,1799,0,Pune,West,Debit Card,3598,0.0,3598.0
+ORD5019,2026-02-12,CUST037,P012,Mobile Holder,Accessories,1,299,0,Jaipur,North,Credit Card,299,0.0,299.0
+ORD5020,2026-04-30,CUST022,P012,Mobile Holder,Accessories,3,299,10,Nagpur,Central,Cash,897,89.7,807.3
+ORD5021,2026-03-15,CUST014,P012,Mobile Holder,Accessories,3,299,15,Indore,Central,UPI,897,134.55,762.45
+ORD5022,2026-01-18,CUST030,P005,Smart Watch,Electronics,1,2499,10,Pune,West,Debit Card,2499,249.9,2249.1
+ORD5023,2026-04-01,CUST022,P009,Desk Lamp,Home & Lifestyle,5,899,0,Mumbai,West,Cash,4495,0.0,4495.0
+ORD5024,2026-03-11,CUST030,P006,Water Bottle,Home & Lifestyle,1,399,0,Bengaluru,South,Cash,399,0.0,399.0
+ORD5025,2026-01-17,CUST015,P008,Headphones,Electronics,5,1799,0,Nashik,West,Net Banking,8995,0.0,8995.0
+ORD5026,2026-05-07,CUST033,P005,Smart Watch,Electronics,3,2499,0,Chennai,South,Net Banking,7497,0.0,7497.0
+ORD5027,2026-05-10,CUST032,P004,Laptop Stand,Accessories,2,799,5,Delhi,North,Credit Card,1598,79.9,1518.1
+ORD5028,2026-06-12,CUST031,P001,Wireless Mouse,Electronics,3,599,5,Pune,West,Credit Card,1797,89.85,1707.15
+ORD5029,2026-04-15,CUST020,P009,Desk Lamp,Home & Lifestyle,5,899,0,Nashik,West,Net Banking,4495,0.0,4495.0
+ORD5030,2026-05-10,CUST014,P001,Wireless Mouse,Electronics,3,599,5,Delhi,North,Cash,1797,89.85,1707.15
+ORD5031,2026-04-28,CUST033,P002,Bluetooth Speaker,Electronics,1,1499,0,Hyderabad,South,Debit Card,1499,0.0,1499.0
+ORD5032,2026-03-31,CUST029,P010,Notebook Set,Stationery,1,299,0,Pune,West,UPI,299,0.0,299.0
+ORD5033,2026-04-17,CUST013,P009,Desk Lamp,Home & Lifestyle,1,899,0,Mumbai,West,Net Banking,899,0.0,899.0
+ORD5034,2026-03-05,CUST013,P012,Mobile Holder,Accessories,3,299,10,Hyderabad,South,UPI,897,89.7,807.3
+ORD5035,2026-03-29,CUST003,P002,Bluetooth Speaker,Electronics,3,1499,10,Chennai,South,UPI,4497,449.7,4047.3
+ORD5036,2026-03-30,CUST007,P004,Laptop Stand,Accessories,4,799,15,Bengaluru,South,Debit Card,3196,479.4,2716.6
+ORD5037,2026-02-18,CUST024,P007,Backpack,Bags,5,1299,0,Bengaluru,South,Debit Card,6495,0.0,6495.0
+ORD5038,2026-01-05,CUST001,P011,Power Bank,Electronics,2,1199,15,Bengaluru,South,Net Banking,2398,359.7,2038.3
+ORD5039,2026-04-11,CUST029,P007,Backpack,Bags,2,1299,0,Mumbai,West,Cash,2598,0.0,2598.0
+ORD5040,2026-04-30,CUST041,P002,Bluetooth Speaker,Electronics,2,1499,10,Nagpur,Central,Cash,2998,299.8,2698.2
+ORD5041,2026-06-14,CUST011,P004,Laptop Stand,Accessories,4,799,0,Mumbai,West,UPI,3196,0.0,3196.0
+ORD5042,2026-03-09,CUST020,P002,Bluetooth Speaker,Electronics,3,1499,15,Hyderabad,South,Net Banking,4497,674.55,3822.45
+ORD5043,2026-06-21,CUST027,P012,Mobile Holder,Accessories,2,299,0,Nashik,West,Debit Card,598,0.0,598.0
+ORD5044,2026-06-18,CUST023,P011,Power Bank,Electronics,5,1199,0,Nagpur,Central,UPI,5995,0.0,5995.0
+ORD5045,2026-06-28,CUST004,P004,Laptop Stand,Accessories,5,799,15,Bengaluru,South,Cash,3995,599.25,3395.75
+ORD5046,2026-06-10,CUST021,P011,Power Bank,Electronics,2,1199,5,Jaipur,North,Credit Card,2398,119.9,2278.1
+ORD5047,2026-04-30,CUST039,P001,Wireless Mouse,Electronics,2,599,5,Delhi,North,UPI,1198,59.9,1138.1
+ORD5048,2026-02-17,CUST041,P009,Desk Lamp,Home & Lifestyle,2,899,15,Delhi,North,Credit Card,1798,269.7,1528.3
+ORD5049,2026-05-30,CUST033,P001,Wireless Mouse,Electronics,1,599,0,Mumbai,West,UPI,599,0.0,599.0
+ORD5050,2026-06-07,CUST013,P005,Smart Watch,Electronics,4,2499,0,Hyderabad,South,Credit Card,9996,0.0,9996.0
+ORD5051,2026-06-24,CUST019,P012,Mobile Holder,Accessories,2,299,5,Delhi,North,UPI,598,29.9,568.1
+ORD5052,2026-02-12,CUST001,P012,Mobile Holder,Accessories,1,299,0,Pune,West,Cash,299,0.0,299.0
+ORD5053,2026-04-02,CUST033,P012,Mobile Holder,Accessories,2,299,10,Mumbai,West,Debit Card,598,59.8,538.2
+ORD5054,2026-05-25,CUST004,P006,Water Bottle,Home & Lifestyle,5,399,10,Mumbai,West,Cash,1995,199.5,1795.5
+ORD5055,2026-01-24,CUST004,P010,Notebook Set,Stationery,3,299,15,Mumbai,West,Credit Card,897,134.55,762.45
+ORD5056,2026-03-30,CUST014,P012,Mobile Holder,Accessories,1,299,10,Nashik,West,Net Banking,299,29.9,269.1
+ORD5057,2026-06-16,CUST026,P007,Backpack,Bags,5,1299,0,Nagpur,Central,Debit Card,6495,0.0,6495.0
+ORD5058,2026-01-20,CUST033,P002,Bluetooth Speaker,Electronics,5,1499,0,Indore,Central,Debit Card,7495,0.0,7495.0
+ORD5059,2026-04-18,CUST032,P001,Wireless Mouse,Electronics,1,599,15,Chennai,South,Net Banking,599,89.85,509.15
+ORD5060,2026-05-22,CUST029,P006,Water Bottle,Home & Lifestyle,4,399,0,Bengaluru,South,UPI,1596,0.0,1596.0
+ORD5061,2026-05-24,CUST015,P004,Laptop Stand,Accessories,2,799,0,Jaipur,North,Debit Card,1598,0.0,1598.0
+ORD5062,2026-06-06,CUST013,P010,Notebook Set,Stationery,5,299,10,Indore,Central,Debit Card,1495,149.5,1345.5
+ORD5063,2026-03-19,CUST042,P002,Bluetooth Speaker,Electronics,5,1499,10,Nashik,West,Net Banking,7495,749.5,6745.5
+ORD5064,2026-02-15,CUST043,P004,Laptop Stand,Accessories,3,799,0,Bengaluru,South,Cash,2397,0.0,2397.0
+ORD5065,2026-01-20,CUST021,P011,Power Bank,Electronics,5,1199,0,Jaipur,North,Debit Card,5995,0.0,5995.0
+ORD5066,2026-05-29,CUST040,P005,Smart Watch,Electronics,1,2499,0,Mumbai,West,UPI,2499,0.0,2499.0
+ORD5067,2026-01-31,CUST025,P011,Power Bank,Electronics,3,1199,0,Chennai,South,UPI,3597,0.0,3597.0
+ORD5068,2026-01-05,CUST009,P006,Water Bottle,Home & Lifestyle,3,399,0,Mumbai,West,UPI,1197,0.0,1197.0
+ORD5069,2026-04-17,CUST035,P010,Notebook Set,Stationery,3,299,10,Pune,West,Credit Card,897,89.7,807.3
+ORD5070,2026-04-02,CUST035,P010,Notebook Set,Stationery,5,299,15,Nashik,West,Net Banking,1495,224.25,1270.75
+ORD5071,2026-02-03,CUST010,P007,Backpack,Bags,3,1299,0,Pune,West,Credit Card,3897,0.0,3897.0
+ORD5072,2026-03-17,CUST001,P008,Headphones,Electronics,5,1799,0,Hyderabad,South,Credit Card,8995,0.0,8995.0
+ORD5073,2026-01-20,CUST005,P012,Mobile Holder,Accessories,5,299,15,Hyderabad,South,UPI,1495,224.25,1270.75
+ORD5074,2026-01-19,CUST035,P005,Smart Watch,Electronics,4,2499,15,Chennai,South,Net Banking,9996,1499.4,8496.6
+ORD5075,2026-05-25,CUST027,P003,USB Cable,Accessories,2,199,10,Chennai,South,Cash,398,39.8,358.2
+ORD5076,2026-01-26,CUST014,P008,Headphones,Electronics,4,1799,5,Delhi,North,Debit Card,7196,359.8,6836.2
+ORD5077,2026-03-25,CUST030,P012,Mobile Holder,Accessories,5,299,5,Jaipur,North,Cash,1495,74.75,1420.25
+ORD5078,2026-01-27,CUST008,P003,USB Cable,Accessories,1,199,5,Nagpur,Central,Debit Card,199,9.95,189.05
+ORD5079,2026-03-08,CUST032,P008,Headphones,Electronics,2,1799,5,Nagpur,Central,Credit Card,3598,179.9,3418.1
+ORD5080,2026-05-04,CUST035,P006,Water Bottle,Home & Lifestyle,1,399,0,Nashik,West,Net Banking,399,0.0,399.0
+ORD5081,2026-03-29,CUST020,P009,Desk Lamp,Home & Lifestyle,5,899,0,Chennai,South,Debit Card,4495,0.0,4495.0
+ORD5082,2026-04-28,CUST024,P012,Mobile Holder,Accessories,3,299,15,Jaipur,North,Debit Card,897,134.55,762.45
+ORD5083,2026-02-22,CUST002,P010,Notebook Set,Stationery,1,299,10,Indore,Central,Credit Card,299,29.9,269.1
+ORD5084,2026-06-05,CUST041,P008,Headphones,Electronics,3,1799,0,Indore,Central,Cash,5397,0.0,5397.0
+ORD5085,2026-05-11,CUST023,P008,Headphones,Electronics,4,1799,0,Pune,West,Net Banking,7196,0.0,7196.0
+ORD5086,2026-06-22,CUST018,P009,Desk Lamp,Home & Lifestyle,5,899,15,Mumbai,West,Debit Card,4495,674.25,3820.75
+ORD5087,2026-05-24,CUST004,P006,Water Bottle,Home & Lifestyle,5,399,15,Delhi,North,Credit Card,1995,299.25,1695.75
+ORD5088,2026-01-19,CUST008,P009,Desk Lamp,Home & Lifestyle,1,899,10,Hyderabad,South,UPI,899,89.9,809.1
+ORD5089,2026-04-14,CUST030,P002,Bluetooth Speaker,Electronics,1,1499,5,Hyderabad,South,Debit Card,1499,74.95,1424.05
+ORD5090,2026-05-25,CUST011,P009,Desk Lamp,Home & Lifestyle,5,899,5,Delhi,North,Debit Card,4495,224.75,4270.25
+ORD5091,2026-01-23,CUST032,P002,Bluetooth Speaker,Electronics,5,1499,0,Chennai,South,UPI,7495,0.0,7495.0
+ORD5092,2026-03-17,CUST009,P006,Water Bottle,Home & Lifestyle,4,399,10,Indore,Central,Cash,1596,159.6,1436.4
+ORD5093,2026-06-11,CUST028,P009,Desk Lamp,Home & Lifestyle,4,899,10,Nashik,West,Credit Card,3596,359.6,3236.4
+ORD5094,2026-02-27,CUST042,P010,Notebook Set,Stationery,3,299,0,Nashik,West,UPI,897,0.0,897.0
+ORD5095,2026-03-21,CUST006,P002,Bluetooth Speaker,Electronics,3,1499,5,Chennai,South,Cash,4497,224.85,4272.15
+ORD5096,2026-06-18,CUST027,P003,USB Cable,Accessories,5,199,10,Hyderabad,South,Debit Card,995,99.5,895.5
+ORD5097,2026-06-27,CUST037,P002,Bluetooth Speaker,Electronics,4,1499,10,Nashik,West,Net Banking,5996,599.6,5396.4
+ORD5098,2026-06-03,CUST006,P006,Water Bottle,Home & Lifestyle,2,399,10,Mumbai,West,UPI,798,79.8,718.2
+ORD5099,2026-05-04,CUST005,P006,Water Bottle,Home & Lifestyle,1,399,0,Hyderabad,South,Debit Card,399,0.0,399.0
+ORD5100,2026-02-23,CUST014,P009,Desk Lamp,Home & Lifestyle,3,899,5,Jaipur,North,Debit Card,2697,134.85,2562.15
+ORD5101,2026-06-15,CUST024,P001,Wireless Mouse,Electronics,3,599,10,Nashik,West,UPI,1797,179.7,1617.3
+ORD5102,2026-06-08,CUST034,P005,Smart Watch,Electronics,1,2499,0,Chennai,South,Net Banking,2499,0.0,2499.0
+ORD5103,2026-06-29,CUST006,P001,Wireless Mouse,Electronics,4,599,10,Mumbai,West,Cash,2396,239.6,2156.4
+ORD5104,2026-06-11,CUST011,P008,Headphones,Electronics,4,1799,0,Pune,West,Credit Card,7196,0.0,7196.0
+ORD5105,2026-05-21,CUST001,P006,Water Bottle,Home & Lifestyle,5,399,0,Mumbai,West,Net Banking,1995,0.0,1995.0
+ORD5106,2026-01-08,CUST007,P004,Laptop Stand,Accessories,5,799,0,Indore,Central,UPI,3995,0.0,3995.0
+ORD5107,2026-05-25,CUST013,P010,Notebook Set,Stationery,5,299,0,Indore,Central,Net Banking,1495,0.0,1495.0
+ORD5108,2026-05-25,CUST006,P003,USB Cable,Accessories,4,199,15,Pune,West,Cash,796,119.4,676.6
+ORD5109,2026-05-31,CUST020,P011,Power Bank,Electronics,5,1199,0,Indore,Central,Credit Card,5995,0.0,5995.0
+ORD5110,2026-04-02,CUST024,P002,Bluetooth Speaker,Electronics,4,1499,10,Mumbai,West,Cash,5996,599.6,5396.4
+ORD5111,2026-01-29,CUST003,P002,Bluetooth Speaker,Electronics,3,1499,10,Jaipur,North,UPI,4497,449.7,4047.3
+ORD5112,2026-05-09,CUST033,P001,Wireless Mouse,Electronics,1,599,20,Nagpur,Central,Cash,599,119.8,479.2
+ORD5113,2026-04-22,CUST010,P007,Backpack,Bags,1,1299,0,Pune,West,Net Banking,1299,0.0,1299.0
+ORD5114,2026-02-01,CUST034,P006,Water Bottle,Home & Lifestyle,3,399,0,Delhi,North,UPI,1197,0.0,1197.0
+ORD5115,2026-03-25,CUST011,P005,Smart Watch,Electronics,3,2499,10,Chennai,South,Cash,7497,749.7,6747.3
+ORD5116,2026-01-27,CUST024,P011,Power Bank,Electronics,3,1199,15,Hyderabad,South,Credit Card,3597,539.55,3057.45
+ORD5117,2026-05-07,CUST020,P006,Water Bottle,Home & Lifestyle,3,399,10,Hyderabad,South,Net Banking,1197,119.7,1077.3
+ORD5118,2026-04-02,CUST040,P002,Bluetooth Speaker,Electronics,3,1499,5,Mumbai,West,Debit Card,4497,224.85,4272.15
+ORD5119,2026-01-26,CUST005,P002,Bluetooth Speaker,Electronics,5,1499,0,Mumbai,West,Credit Card,7495,0.0,7495.0
+ORD5120,2026-04-21,CUST042,P008,Headphones,Electronics,4,1799,10,Bengaluru,South,Debit Card,7196,719.6,6476.4
+ORD5121,2026-02-09,CUST026,P002,Bluetooth Speaker,Electronics,5,1499,10,Bengaluru,South,Credit Card,7495,749.5,6745.5
+ORD5122,2026-03-17,CUST007,P012,Mobile Holder,Accessories,2,299,5,Pune,West,Credit Card,598,29.9,568.1
+ORD5123,2026-04-13,CUST024,P002,Bluetooth Speaker,Electronics,2,1499,10,Hyderabad,South,Cash,2998,299.8,2698.2
+ORD5124,2026-02-27,CUST015,P008,Headphones,Electronics,4,1799,10,Indore,Central,Debit Card,7196,719.6,6476.4
+ORD5125,2026-04-24,CUST042,P003,USB Cable,Accessories,3,199,5,Bengaluru,South,Debit Card,597,29.85,567.15
+ORD5126,2026-06-09,CUST037,P010,Notebook Set,Stationery,3,299,15,Delhi,North,Debit Card,897,134.55,762.45
+ORD5127,2026-05-25,CUST023,P009,Desk Lamp,Home & Lifestyle,2,899,0,Hyderabad,South,Net Banking,1798,0.0,1798.0
+ORD5128,2026-01-22,CUST038,P005,Smart Watch,Electronics,1,2499,0,Bengaluru,South,Net Banking,2499,0.0,2499.0
+ORD5129,2026-02-21,CUST021,P010,Notebook Set,Stationery,1,299,0,Pune,West,UPI,299,0.0,299.0
+ORD5130,2026-05-14,CUST019,P009,Desk Lamp,Home & Lifestyle,1,899,0,Nashik,West,Net Banking,899,0.0,899.0
+ORD5131,2026-03-09,CUST011,P009,Desk Lamp,Home & Lifestyle,3,899,0,Jaipur,North,Cash,2697,0.0,2697.0
+ORD5132,2026-03-08,CUST004,P009,Desk Lamp,Home & Lifestyle,3,899,20,Mumbai,West,Net Banking,2697,539.4,2157.6
+ORD5133,2026-02-26,CUST007,P006,Water Bottle,Home & Lifestyle,3,399,10,Delhi,North,Cash,1197,119.7,1077.3
+ORD5134,2026-04-26,CUST030,P010,Notebook Set,Stationery,5,299,0,Nashik,West,Credit Card,1495,0.0,1495.0
+ORD5135,2026-01-31,CUST018,P010,Notebook Set,Stationery,3,299,0,Hyderabad,South,Net Banking,897,0.0,897.0
+ORD5136,2026-04-11,CUST035,P012,Mobile Holder,Accessories,5,299,15,Chennai,South,Net Banking,1495,224.25,1270.75
+ORD5137,2026-03-23,CUST015,P008,Headphones,Electronics,3,1799,5,Mumbai,West,UPI,5397,269.85,5127.15
+ORD5138,2026-03-20,CUST040,P011,Power Bank,Electronics,1,1199,5,Delhi,North,UPI,1199,59.95,1139.05
+ORD5139,2026-06-13,CUST028,P004,Laptop Stand,Accessories,2,799,0,Mumbai,West,Credit Card,1598,0.0,1598.0
+ORD5140,2026-03-30,CUST032,P003,USB Cable,Accessories,1,199,10,Nagpur,Central,Debit Card,199,19.9,179.1
+ORD5141,2026-02-14,CUST037,P001,Wireless Mouse,Electronics,2,599,15,Pune,West,Cash,1198,179.7,1018.3
+ORD5142,2026-05-01,CUST027,P007,Backpack,Bags,3,1299,10,Indore,Central,UPI,3897,389.7,3507.3
+ORD5143,2026-04-08,CUST041,P009,Desk Lamp,Home & Lifestyle,4,899,0,Nashik,West,Net Banking,3596,0.0,3596.0
+ORD5144,2026-05-19,CUST016,P004,Laptop Stand,Accessories,3,799,15,Bengaluru,South,Debit Card,2397,359.55,2037.45
+ORD5145,2026-04-17,CUST017,P006,Water Bottle,Home & Lifestyle,2,399,15,Chennai,South,Credit Card,798,119.7,678.3
+ORD5146,2026-04-07,CUST001,P007,Backpack,Bags,5,1299,0,Bengaluru,South,Credit Card,6495,0.0,6495.0
+ORD5147,2026-04-24,CUST001,P012,Mobile Holder,Accessories,4,299,0,Chennai,South,Credit Card,1196,0.0,1196.0
+ORD5148,2026-01-06,CUST030,P004,Laptop Stand,Accessories,2,799,15,Mumbai,West,Debit Card,1598,239.7,1358.3
+ORD5149,2026-04-19,CUST018,P006,Water Bottle,Home & Lifestyle,1,399,0,Nashik,West,Credit Card,399,0.0,399.0
+ORD5150,2026-04-25,CUST035,P003,USB Cable,Accessories,3,199,20,Delhi,North,Cash,597,119.4,477.6
